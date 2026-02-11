@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticker Shop</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem;
+        }
+        nav a:hover {
+            background-color: #555;
+        }
+        .hero {
+            text-align: center;
+            padding: 2rem;
+            background-color: #fff;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            padding: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .sticker {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 1rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .sticker img {
+            max-width: 100%;
+            height: auto;
+        }
+        .buy-btn {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            cursor: pointer;
+            border-radius: 4px;
+            margin-top: 0.5rem;
+        }
+        .buy-btn:hover {
+            background-color: #218838;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: #333;
+            color: white;
+        }
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+                padding: 1rem;
+            }
+            nav {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Sticker Shop</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Welcome to Our Sticker Collection!</h2>
+        <p>Discover fun and unique stickers for your devices, notebooks, and more. Browse our gallery and start shopping!</p>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="sticker">
+            <img src="https://via.placeholder.com/200x200?text=Sticker+1" alt="Sticker 1">
+            <h3>Funny Cat</h3>
+            <p>$2.99</p>
+            <button class="buy-btn" onclick="buySticker('Funny Cat')">Buy Now</button>
+        </div>
+        <div class="sticker">
+            <img src="https://via.placeholder.com/200x200?text=Sticker+2" alt="Sticker 2">
+            <h3>Space Explorer</h3>
+            <p>$3.49</p>
+            <button class="buy-btn" onclick="buySticker('Space Explorer')">Buy Now</button>
+        </div>
+        <div class="sticker">
+            <img src="https://via.placeholder.com/200x200?text=Sticker+3" alt="Sticker 3">
+            <h3>Retro Robot</h3>
+            <p>$2.99</p>
+            <button class="buy-btn" onclick="buySticker('Retro Robot')">Buy Now</button>
+        </div>
+        <div class="sticker">
+            <img src="https://via.placeholder.com/200x200?text=Sticker+4" alt="Sticker 4">
+            <h3>Adventure Bike</h3>
+            <p>$3.99</p>
+            <button class="buy-btn" onclick="buySticker('Adventure Bike')">Buy Now</button>
+        </div>
+        <div class="sticker">
+            <img src="https://via.placeholder.com/200x200?text=Sticker+5" alt="Sticker 5">
+            <h3>Mountain Peak</h3>
+            <p>$2.49</p>
+            <button class="buy-btn" onclick="buySticker('Mountain Peak')">Buy Now</button>
+        </div>
+        <div class="sticker">
+            <img src="https://via.placeholder.com/200x200?text=Sticker+6" alt="Sticker 6">
+            <h3>Galaxy Vibes</h3>
+            <p>$3.49</p>
+            <button class="buy-btn" onclick="buySticker('Galaxy Vibes')">Buy Now</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Sticker Shop. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function buySticker(stickerName) {
+            alert(`You have selected to buy: ${stickerName}. (This is a demo - in a real site, this would redirect to a payment page.)`);
+        }
+    </script>
+</body>
+</html>
